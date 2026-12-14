@@ -1,6 +1,6 @@
-# <Nome do cliente>
+# Nome do cliente (template)
 
-Modelo enxuto: copie esta pasta para `clientes/<nome-do-cliente>/`, preencha os campos e apague esta linha.
+Modelo enxuto: copie esta pasta para `clientes/<nome-do-cliente>/`, preencha os campos, troque o título pelo nome do cliente e apague esta linha.
 
 ## Ficha rápida
 
