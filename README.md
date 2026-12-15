@@ -1,6 +1,6 @@
 # castelo-ops
 
-Referência estrutural de repositório para uma agência com vários gestores trabalhando com apoio de IA. É um ponto de partida para a equipe de desenvolvimento adaptar — não um modelo fechado.
+Referência estrutural de repositório para uma agência com vários gestores trabalhando com apoio de IA.
 
 ## Estrutura proposta
 
@@ -31,3 +31,8 @@ Referência estrutural de repositório para uma agência com vários gestores tr
 - Não registrar credenciais nem dados sensíveis no repositório.
 - Toda alteração relevante passa por revisão de outra pessoa da equipe (ver `CONTRIBUTING.md`).
 - Uso de IA é registrado em `registro-ia/` dentro da pasta do cliente.
+
+## Skills e mission-control
+
+- [`skills/`](skills/README.md) — catálogo de padrões curtos (LP, criativo, vídeo/Reels, copy, tracking, relatório semanal e WhatsApp).
+- [`clientes/_template/mission-control/`](clientes/_template/mission-control/README.md) — estado, linha do tempo, NPS/satisfação, riscos, tratativas e próximo passo de cada cliente.
