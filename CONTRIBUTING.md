@@ -21,3 +21,7 @@ Referência simples para vários gestores trabalharem no mesmo repositório sem 
 
 - Conteúdo gerado com IA é revisado por uma pessoa antes do merge.
 - O uso fica registrado em `registro-ia/` na pasta do cliente (ver `AGENTS.md`).
+## Skills e mission-control
+
+- Padrões reutilizáveis ficam em [`skills/`](skills/README.md); ao melhorar um padrão, editar a skill correspondente em vez de criar cópia na pasta do cliente.
+- Estado, linha do tempo, NPS/satisfação, riscos, tratativas e próximo passo ficam em `mission-control/` na pasta do cliente (modelo em [`clientes/_template/mission-control/`](clientes/_template/mission-control/README.md)).
