@@ -27,3 +27,7 @@ Instruções de referência para gestores e assistentes de IA (incluindo Claude)
 - Atualizar `clientes/INDICE.md` se algo mudou (responsável, status, localidade).
 - Deixar entregáveis em `entregaveis/` e pendências abertas em `pendencias/`.
 - Descrever a alteração de forma curta e clara na mensagem de commit ou no pull request.
+## Skills e mission-control
+
+- Para tarefas recorrentes, seguir o padrão em [`skills/`](skills/README.md) (LP, criativo, vídeo/Reels, copy, tracking, relatório semanal, WhatsApp).
+- Estado do cliente fica em `mission-control/` dentro da pasta do cliente (modelo em [`clientes/_template/mission-control/`](clientes/_template/mission-control/README.md)): atualizar estado, linha do tempo, NPS/satisfação, riscos, tratativas e próximo passo.
